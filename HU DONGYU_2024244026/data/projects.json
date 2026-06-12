@@ -1,0 +1,98 @@
+[
+  {
+    "id": "project001",
+    "title": "Love Traveling",
+    "thumbnail": "images/project1.jpg",
+   
+    "featured": true,
+    "detailImages": [
+      "images/imagesdetail-project1.jpg",
+      "images/imagesdetail-project01.jpg",
+      "images/imagesdetail-project001.jpg"
+    ],
+    "description": "푸른 바다 위를 '날아가는' 느낌을 경험하고 싶습니까? 부산 송도 해상 케이블카는 단연코 당신의 선택입니다."
+  },
+  {
+    "id": "project002",
+    "title": "My School",
+    "thumbnail": "images/project2.jpg",
+    
+    "featured": false,
+    "detailImages": [
+      "images/imagesdetail-project2.jpg",
+      "images/imagesdetail-project02.jpg",
+      "images/imagesdetail-project002.jpg"
+    ],
+    "description": "사계절의 그림 같은 풍경은 자연에 둘러싸여 있으며, 캠퍼스 면적이 넓고 녹화율이 매우 높다는 것이 가장 큰 특징입니다."
+  },
+  {
+    "id": "project003",
+    "title": "Enjoying Good Food",
+    "thumbnail": "images/project3.jpg",
+    
+    "featured": false,
+    "detailImages": [
+      "images/imagesdetail-project3.jpg",
+      "images/imagesdetail-project03.jpg",
+      "images/imagesdetail-project003.jpg"
+    ],
+    "description": "제대로 된 한국 음식을 알고 싶다면 치킨과 파오차이만이 아닙니다! 길거리 음식부터 궁중 요리까지 한국의 음식 문화는 광범위하고 심오하며 놀라운 맛으로 가득 차 있습니다."
+  },
+  {
+    "id": "project004",
+    "title": "MY Hobby",
+    "thumbnail": "images/project4.jpg",
+    
+    "featured": false,
+    "detailImages": [
+      "images/imagesdetail-project4.jpg",
+      "images/imagesdetail-project04.jpg",
+      "images/imagesdetail-project004.jpg"
+    ],
+    "description": "우리가 관측할 수 있는 우주의 지름은 약 930억 광년이지만, 이는 실제 우주의 일부에 불과할 수 있습니다. 광속으로 비행하여 관측 가능한 우주를 횡단하는 데 약 930억 년이 걸립니다."
+  },
+  {
+    "id": "project005",
+    "title": "Favorite film and TV Characters",
+    "thumbnail": "images/project5.jpg",
+   
+    "featured": false,
+    "detailImages": [
+      "images/imagesdetail-project5.jpg",
+      "images/imagesdetail-project05.jpg"
+    ],
+    "description": "푸른 바다 위를 '날아가는' 느낌을 경험하고 싶습니까? 부산 송도 해상 케이블카는 단연코 당신의 선택입니다."
+  },
+  {
+    "id": "project006",
+    "title": "Favorite Games",
+    "thumbnail": "images/project6.jpg",
+    
+    "featured": false,
+    "detailImages": [
+      "images/imagesdetail-project6.jpg",
+      "images/imagesdetail-project06.jpg",
+      "images/imagesdetail-project006.jpg"
+    ],
+    "description": "푸른 바다 위를 '날아가는' 느낌을 경험하고 싶습니까? 부산 송도 해상 케이블카는 단연코 당신의 선택입니다."
+  },
+
+  {
+  "id": "project007",
+   "title": "Calligraphy",
+   "thumbnail": "images/project7.jpg",
+   "featured": false,
+   "detailImages": [
+      "images/imagesdetail-project7.jpg",
+      "images/imagesdetail-project07.jpg",
+      "images/imagesdetail-project007.jpg"
+    ],
+    "description": "서예를 연습하는 과정 자체가 마음을 가라앉히는 과정입니다."
+
+  }
+
+]
+
+
+
+  
